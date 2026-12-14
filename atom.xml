@@ -112,6 +112,29 @@
   </entry>
   
   <entry>
+    <title>TypeScript 的 class 类型</title>
+    <link href="http://example.com/2023/09/05/ts-class/"/>
+    <id>http://example.com/2023/09/05/ts-class/</id>
+    <published>2023-09-05T02:50:55.000Z</published>
+    <updated>2026-12-14T07:00:24.015Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h2&gt;&lt;p&gt;类（class）是面向对象编程的基本构件，封装了属性和方法，TypeScript</summary>
+        
+      
+    
+    
+    
+    <category term="TS教程" scheme="http://example.com/categories/TS%E6%95%99%E7%A8%8B/"/>
+    
+    
+  </entry>
+  
+  <entry>
     <title>TypeScript 基本用法</title>
     <link href="http://example.com/2023/09/05/ts-basic/"/>
     <id>http://example.com/2023/09/05/ts-basic/</id>
@@ -125,29 +148,6 @@
         
     <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;p&gt;本章介绍 TypeScript 的一些最基本的语法和用法。&lt;/p&gt;
 &lt;h2 id=&quot;类型声明&quot;&gt;&lt;a href=&quot;#类型声明&quot; class=&quot;headerlink&quot;</summary>
-        
-      
-    
-    
-    
-    <category term="TS教程" scheme="http://example.com/categories/TS%E6%95%99%E7%A8%8B/"/>
-    
-    
-  </entry>
-  
-  <entry>
-    <title>TypeScript 的 class 类型</title>
-    <link href="http://example.com/2023/09/05/ts-class/"/>
-    <id>http://example.com/2023/09/05/ts-class/</id>
-    <published>2023-09-05T02:50:55.000Z</published>
-    <updated>2026-12-14T07:00:24.015Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h2&gt;&lt;p&gt;类（class）是面向对象编程的基本构件，封装了属性和方法，TypeScript</summary>
         
       
     
@@ -207,29 +207,6 @@
   </entry>
   
   <entry>
-    <title>declare 关键字</title>
-    <link href="http://example.com/2023/09/05/ts-declare/"/>
-    <id>http://example.com/2023/09/05/ts-declare/</id>
-    <published>2023-09-05T02:50:55.000Z</published>
-    <updated>2026-12-14T07:00:24.018Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h2&gt;&lt;p&gt;declare</summary>
-        
-      
-    
-    
-    
-    <category term="TS教程" scheme="http://example.com/categories/TS%E6%95%99%E7%A8%8B/"/>
-    
-    
-  </entry>
-  
-  <entry>
     <title>装饰器（旧语法）</title>
     <link href="http://example.com/2023/09/05/ts-decorator-legacy/"/>
     <id>http://example.com/2023/09/05/ts-decorator-legacy/</id>
@@ -242,6 +219,29 @@
         
         
     <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;p&gt;上一章介绍了装饰器的标准语法，那是在2022年通过成为标准的。但是在此之前，TypeScript</summary>
+        
+      
+    
+    
+    
+    <category term="TS教程" scheme="http://example.com/categories/TS%E6%95%99%E7%A8%8B/"/>
+    
+    
+  </entry>
+  
+  <entry>
+    <title>declare 关键字</title>
+    <link href="http://example.com/2023/09/05/ts-declare/"/>
+    <id>http://example.com/2023/09/05/ts-declare/</id>
+    <published>2023-09-05T02:50:55.000Z</published>
+    <updated>2026-12-14T07:00:24.018Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h2&gt;&lt;p&gt;declare</summary>
         
       
     
@@ -346,19 +346,18 @@
   </entry>
   
   <entry>
-    <title>TypeScript 泛型</title>
-    <link href="http://example.com/2023/09/05/ts-generics/"/>
-    <id>http://example.com/2023/09/05/ts-generics/</id>
+    <title>TypeScript 语言简介</title>
+    <link href="http://example.com/2023/09/05/ts-intro/"/>
+    <id>http://example.com/2023/09/05/ts-intro/</id>
     <published>2023-09-05T02:50:55.000Z</published>
-    <updated>2026-12-14T07:00:24.022Z</updated>
+    <updated>2026-12-14T07:00:24.024Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h2&gt;&lt;p&gt;有些时候，函数返回值的类型与参数类型是相关的。&lt;/p&gt;
-&lt;figure</summary>
+    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;概述&quot;&gt;&lt;a href=&quot;#概述&quot; class=&quot;headerlink&quot; title=&quot;概述&quot;&gt;&lt;/a&gt;概述&lt;/h2&gt;&lt;p&gt;TypeScript（简称 TS）是微软公司开发的一种基于 JavaScript</summary>
         
       
     
@@ -393,18 +392,19 @@
   </entry>
   
   <entry>
-    <title>TypeScript 语言简介</title>
-    <link href="http://example.com/2023/09/05/ts-intro/"/>
-    <id>http://example.com/2023/09/05/ts-intro/</id>
+    <title>TypeScript 泛型</title>
+    <link href="http://example.com/2023/09/05/ts-generics/"/>
+    <id>http://example.com/2023/09/05/ts-generics/</id>
     <published>2023-09-05T02:50:55.000Z</published>
-    <updated>2026-12-14T07:00:24.024Z</updated>
+    <updated>2026-12-14T07:00:24.022Z</updated>
     
     
       
       
         
         
-    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;概述&quot;&gt;&lt;a href=&quot;#概述&quot; class=&quot;headerlink&quot; title=&quot;概述&quot;&gt;&lt;/a&gt;概述&lt;/h2&gt;&lt;p&gt;TypeScript（简称 TS）是微软公司开发的一种基于 JavaScript</summary>
+    <summary type="html">&lt;div id=&quot;readmore-container&quot;&gt;&lt;h2 id=&quot;简介&quot;&gt;&lt;a href=&quot;#简介&quot; class=&quot;headerlink&quot; title=&quot;简介&quot;&gt;&lt;/a&gt;简介&lt;/h2&gt;&lt;p&gt;有些时候，函数返回值的类型与参数类型是相关的。&lt;/p&gt;
+&lt;figure</summary>
         
       
     
